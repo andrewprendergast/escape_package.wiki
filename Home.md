@@ -8,4 +8,4 @@ Requires the following MATLAB toolboxes--
 
 Input is a series of points files (.pts) derived from R&D Vision tracking.
 
-Run "initial.m" first, then "batch.m" against the output of **initial.m**
+Run **initial.m** first, then **batch.m** against the output of **initial.m**
