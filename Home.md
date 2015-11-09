@@ -13,6 +13,6 @@ Run **initial.m** first, then **batch.m** against the output of **initial.m**
 **Planed features**
 
 * Define exclusion criteria as a standalone block (with GUI?) up front instead of repeatedly throughout code
-* Incorporate failure 
+* Incorporate **failure.m** better
 * Perform earlier unit conversion
 * Autosave datestamped workspace
